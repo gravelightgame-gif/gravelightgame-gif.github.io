@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gravelight, a one-thumb pixel roguelite</title>
+<meta name="description" content="Carry the last lit lamp through nine dungeons of bullets, bosses and magic. Coming soon to Android.">
+<meta name="theme-color" content="#160c2e">
+<meta property="og:title" content="Gravelight">
+<meta property="og:description" content="Carry the last lit lamp through nine dungeons of bullets, bosses and magic.">
+<meta property="og:image" content="https://gravelightgame-gif.github.io/img/share.png">
+<meta property="og:url" content="https://gravelightgame-gif.github.io/">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:dark;--night:#1a122e;--ink:#fff8e0;--soft:#d9c8e6;--lamp:#ffd95a;--teal:#7fe6d4;--line:#1b0a24}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--ink);font:400 1.5rem/1.4 "Jersey 15",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+h1,h2{margin:0;font-family:"Jacquard 12",serif;font-weight:400;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:var(--lamp);text-underline-offset:.2em}
+a:focus-visible,.shots:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+.scene{display:block;width:100%;image-rendering:pixelated}
+
+.hero{position:relative}
+.hero h1{position:absolute;inset:4.5% 0 auto;text-align:center;font-size:23.5vw;line-height:.95;
+  text-shadow:0 5px 0 var(--line),5px 0 0 var(--line),-5px 0 0 var(--line),0 -5px 0 var(--line),0 10px 0 var(--line)}
+.intro{padding:1.5rem 1.25rem 0;max-width:38rem;margin:auto;text-align:center}
+.intro .hook{font-size:1.9rem;line-height:1.2;text-wrap:balance}
+.intro .when{margin-top:.75rem;color:var(--lamp)}
+
+.about{max-width:38rem;margin:auto;padding:3.5rem 1.25rem;display:grid;gap:1.1rem;color:var(--soft)}
+.shots{list-style:none;margin:0;padding:0 1.25rem 1rem;display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:1.25rem}
+.shots li{flex:0 0 min(72vw,17rem);scroll-snap-align:start}
+.shots img{width:100%;height:auto;border:3px solid #edb945;border-radius:10px}
+.shots p{margin-top:.7rem;line-height:1.2;color:var(--soft)}
+
+.end{padding:4rem 1.25rem 3rem;max-width:38rem;margin:auto;text-align:center;display:grid;gap:1rem;color:var(--soft)}
+.end h2{font-size:3.2rem;line-height:1;color:var(--ink)}
+.end a{overflow-wrap:anywhere}
+footer{background:#241a3a;padding:.5rem 1.25rem 2rem;text-align:center;font-size:1.25rem;color:var(--soft)}
+
+@media(min-width:760px){
+  .hero h1{inset:15% 3% auto 46%;font-size:min(12.5vw,15rem)}
+  .hero .intro{position:absolute;inset:44% 4% auto 47%;padding:0;margin:0;max-width:none;text-shadow:0 3px 0 var(--line),3px 0 0 var(--line),-3px 0 0 var(--line),0 -3px 0 var(--line)}
+  .hero .hook{font-size:min(2.7vw,3rem)}
+  .hero .when{font-size:min(2.1vw,2.2rem);margin-top:.4em}
+  .about{padding:4.5rem 1.25rem;font-size:1.7rem}
+  .shots{max-width:75rem;margin:auto;justify-content:center;overflow:visible}
+  .shots li{flex:1 1 0;max-width:17rem}
+  .end h2{font-size:4.5rem}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <picture>
+    <source media="(min-width:760px)" srcset="img/dusk-wide.png" width="384" height="150">
+    <img class="scene" src="img/dusk-tall.png" width="130" height="196" alt="A skeletal king with antlers and a gold crown holds a glowing orb in front of the setting sun.">
+  </picture>
+  <h1>Gravelight</h1>
+  <div class="intro">
+    <p class="hook">The sun has not risen in a hundred years. You carry the last lit lamp.</p>
+    <p class="when">Coming soon to Android</p>
+  </div>
+</header>
+<main>
+  <section class="about">
+    <p>Gravelight is a dungeon action game you play with one thumb. Your weapons fire on their own. You move, dash straight through walls of bullets, and build something unstoppable before the next boss finds you.</p>
+    <p>There are nine dungeons and eighteen bosses. The first three dungeons are free. One purchase opens the rest, and there is no subscription.</p>
+  </section>
+  <ul class="shots" tabindex="0" aria-label="Screenshots">
+    <li><img src="img/bullets.webp" width="632" height="987" alt="The hero dodges looping streams of bullets from a giant crowned octopus."><p>Dash through bullets, not around them.</p></li>
+    <li><img src="img/fusions.webp" width="632" height="987" alt="Fireballs, scythes and orbs circle the hero in a red stone hall." loading="lazy"><p>Pair the right abilities and they fuse.</p></li>
+    <li><img src="img/powers.webp" width="632" height="987" alt="A tidal wave sweeps across a brown stone hall." loading="lazy"><p>Beat a boss and keep its power.</p></li>
+    <li><img src="img/heroes.webp" width="632" height="987" alt="The hero menu, showing Vex the knife dancer and the other heroes." loading="lazy"><p>Unlock ten heroes, each with their own weapon.</p></li>
+  </ul>
+  <section class="end">
+    <h2>Want to play early?</h2>
+    <p>Gravelight needs testers with Android phones. Write to <a href="mailto:gravelightgame@gmail.com">gravelightgame@gmail.com</a> to join, or to ask anything about the game.</p>
+  </section>
+</main>
+<picture>
+  <source media="(min-width:760px)" srcset="img/dawn-wide.png" width="384" height="110">
+  <img class="scene" src="img/dawn-tall.png" width="130" height="120" alt="The heroes walk toward a rising sun." loading="lazy">
+</picture>
+<footer>
+  <p>A game by Gabriel R Sarao. <a href="privacy.html">Privacy policy</a></p>
+</footer>
+</body>
+</html>
